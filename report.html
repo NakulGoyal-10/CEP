@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CyberSave - Report</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="logo-container">
+      <i class="ph ph-shield-check" style="color: var(--primary); font-size: 2rem;"></i>
+      <div class="logo">Cyber<span>Save</span></div>
+    </a>
+    <div class="nav-links">
+      <a href="index.html" data-i18n="nav_home">Home</a>
+      <a href="learn.html" data-i18n="nav_learn">Learn</a>
+      <a href="quiz.html" data-i18n="nav_quiz">Quiz</a>
+      <a href="report.html" data-i18n="nav_report" style="color: var(--primary);">Report</a>
+    </div>
+    <div class="nav-controls">
+      <select id="lang-toggle">
+        <option value="en">English</option>
+        <option value="hi">हिंदी (Hindi)</option>
+      </select>
+      <button id="theme-toggle-btn" class="theme-toggle" aria-label="Toggle Light/Dark Theme">
+        <i class="ph ph-sun"></i>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+    <div class="quiz-container mt-4">
+      <h1 style="text-align: center; margin-bottom: 0.5rem;" data-i18n="report_title">Cyber Fraud Reporting Center</h1>
+      <p style="text-align: center; color: var(--text-muted); margin-bottom: 2rem;" data-i18n="report_desc">Fill out the details of your incident here. We will compile an action plan for you to use when calling authorities.</p>
+
+      <div class="glass-card mb-2">
+        <form id="cyber-report-form">
+          <div class="form-group">
+            <label for="r-type" data-i18n="form_type_label">Type of Scam</label>
+            <select id="r-type" required>
+              <option value="" disabled selected data-i18n="form_type_default">-- Select Scam Type --</option>
+              <option value="upi" data-i18n="form_type_upi">UPI / Bank Fraud</option>
+              <option value="call" data-i18n="form_type_call">Fake Call / SMS Phishing</option>
+              <option value="social" data-i18n="form_type_social">Social Media / Job Scam</option>
+              <option value="other" data-i18n="form_type_other">Other</option>
+            </select>
+          </div>
+          
+          <div class="form-group">
+            <label for="r-amount" data-i18n="form_amount_label">Amount Lost (₹) - Enter 0 if none</label>
+            <input type="number" id="r-amount" min="0" placeholder="0" required>
+          </div>
+
+          <div class="form-group">
+            <label for="r-date" data-i18n="form_date_label">Date of Incident</label>
+            <input type="date" id="r-date" required>
+          </div>
+
+          <div class="form-group">
+            <label for="r-desc" data-i18n="form_desc_label">Brief Description (What happened?)</label>
+            <textarea id="r-desc" rows="4" required data-i18n="form_desc_label" placeholder="Brief Description (What happened?)"></textarea>
+          </div>
+
+          <button type="submit" class="btn primary" style="width: 100%;">
+            <i class="ph ph-file-text"></i>
+            <span data-i18n="form_submit">Generate Report Action Plan</span>
+          </button>
+        </form>
+      </div>
+
+      <div id="action-plan-result" class="action-plan">
+        <h2 data-i18n="plan_header">Your Prepared Action Plan</h2>
+        <p><i class="ph-fill ph-hand-palm" style="color: var(--secondary);"></i> <span data-i18n="plan_step1">1. Do NOT panic. Keep screenshots of actual transactions ready.</span></p>
+        
+        <p class="mt-2"><i class="ph-fill ph-phone-call" style="color: var(--success);"></i> <span data-i18n="plan_step2">2. Immediately call the National Helpline:</span></p>
+        <div class="call-1930" style="margin-bottom: 2rem;">
+          <i class="ph-fill ph-phone" style="font-size: 3rem; color: var(--secondary);"></i>
+          <div><h2 data-i18n="report_fraud">Report Fraud (1930)</h2></div>
+        </div>
+
+        <p><i class="ph-fill ph-megaphone" style="color: var(--primary);"></i> <span data-i18n="plan_step3">3. Inform the operator of the following details:</span></p>
+        <div style="background: rgba(0,0,0,0.2); padding: 1rem; border-radius: 8px; margin: 0.5rem 0 1.5rem 0;">
+          <p><span class="action-span" id="plan-type"></span></p>
+          <p><span class="action-span" id="plan-amount"></span></p>
+          <p><span class="action-span" id="plan-date"></span></p>
+          <p><span class="action-span" id="plan-desc"></span></p>
+        </div>
+
+        <p><i class="ph-fill ph-globe" style="color: #f1c21b;"></i> <span data-i18n="plan_step4">4. Alternatively, lodge a complaint officially at cybercrime.gov.in.</span></p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p data-i18n="footer_text">Created for Digital Safety & Awareness. Stay Vigilant.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

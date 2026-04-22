@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CyberSave - Quiz</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="logo-container">
+      <i class="ph ph-shield-check" style="color: var(--primary); font-size: 2rem;"></i>
+      <div class="logo">Cyber<span>Save</span></div>
+    </a>
+    <div class="nav-links">
+      <a href="index.html" data-i18n="nav_home">Home</a>
+      <a href="learn.html" data-i18n="nav_learn">Learn</a>
+      <a href="quiz.html" data-i18n="nav_quiz" style="color: var(--primary);">Quiz</a>
+      <a href="report.html" data-i18n="nav_report">Report</a>
+    </div>
+    <div class="nav-controls">
+      <select id="lang-toggle">
+        <option value="en">English</option>
+        <option value="hi">हिंदी (Hindi)</option>
+      </select>
+      <button id="theme-toggle-btn" class="theme-toggle" aria-label="Toggle Light/Dark Theme">
+        <i class="ph ph-sun"></i>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+    <div class="quiz-container mt-4">
+      <h1 style="text-align: center; margin-bottom: 2rem;" data-i18n="quiz_title">Test Your Knowledge</h1>
+
+      <!-- Question 1 -->
+      <div class="glass-card mb-2">
+        <h3 style="margin-bottom: 1.5rem;" data-i18n="quiz_q1">Q1: You get an SMS saying your electricity will be disconnected tonight unless you call a given number. What do you do?</h3>
+        
+        <button class="quiz-option q1-btn" data-correct="false">
+          <span data-i18n="quiz_q1_o1">Call the number immediately.</span>
+        </button>
+        <button class="quiz-option q1-btn" data-correct="true">
+          <span data-i18n="quiz_q1_o2">Ignore it and block the sender. Check official bill.</span>
+        </button>
+        <button class="quiz-option q1-btn" data-correct="false">
+          <span data-i18n="quiz_q1_o3">Reply to the SMS asking for details.</span>
+        </button>
+        
+        <div id="quiz-feedback-1" class="feedback-msg"></div>
+      </div>
+
+      <!-- Question 2 -->
+      <div class="glass-card mb-2">
+        <h3 style="margin-bottom: 1.5rem;" data-i18n="quiz_q2">Q2: You receive an email offering a job that pays ₹50,000/month for 2 hours of work. To start, you must pay an ₹800 registration fee. What should you do?</h3>
+        
+        <button class="quiz-option q2-btn" data-correct="false">
+          <span data-i18n="quiz_q2_o1">Pay the fee, ₹800 is a small amount for a big job.</span>
+        </button>
+        <button class="quiz-option q2-btn" data-correct="false">
+          <span data-i18n="quiz_q2_o2">Provide your bank details to show you are serious.</span>
+        </button>
+        <button class="quiz-option q2-btn" data-correct="true">
+          <span data-i18n="quiz_q2_o3">Block them. Genuine employers never charge you money to join.</span>
+        </button>
+        
+        <div id="quiz-feedback-2" class="feedback-msg"></div>
+      </div>
+
+      <!-- Question 3 -->
+      <div class="glass-card mb-2">
+        <h3 style="margin-bottom: 1.5rem;" data-i18n="quiz_q3">Q3: Your friend messages you on Facebook asking for ₹5000 urgently because they are at a hospital and their UPI is broken.</h3>
+        
+        <button class="quiz-option q3-btn" data-correct="false">
+          <span data-i18n="quiz_q3_o1">Send the money immediately.</span>
+        </button>
+        <button class="quiz-option q3-btn" data-correct="true">
+          <span data-i18n="quiz_q3_o2">Call their phone number directly to verify it's really them.</span>
+        </button>
+        
+        <div id="quiz-feedback-3" class="feedback-msg"></div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <p data-i18n="footer_text">Created for Digital Safety & Awareness. Stay Vigilant.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

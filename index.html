@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CyberSave - Digital Awareness</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="logo-container">
+      <i class="ph ph-shield-check" style="color: var(--primary); font-size: 2rem;"></i>
+      <div class="logo">Cyber<span>Save</span></div>
+    </a>
+    <div class="nav-links">
+      <a href="index.html" data-i18n="nav_home" style="color: var(--primary);">Home</a>
+      <a href="learn.html" data-i18n="nav_learn">Learn</a>
+      <a href="quiz.html" data-i18n="nav_quiz">Quiz</a>
+      <a href="report.html" data-i18n="nav_report">Report</a>
+    </div>
+    <div class="nav-controls">
+      <select id="lang-toggle">
+        <option value="en">English</option>
+        <option value="hi">हिंदी (Hindi)</option>
+      </select>
+      <button id="theme-toggle-btn" class="theme-toggle" aria-label="Toggle Light/Dark Theme">
+        <i class="ph ph-sun"></i>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="glass-card" style="max-width: 800px; padding: 3rem;">
+        <i class="ph-duotone ph-lock-key" style="font-size: 4rem; color: var(--primary); margin-bottom: 1rem;"></i>
+        <h1 data-i18n="hero_title">Protect Your Digital Life</h1>
+        <p data-i18n="hero_desc">Learn how to stay safe from online fraud, fake calls, and UPI scams.</p>
+        <div class="buttons">
+          <a href="learn.html" class="btn primary">
+            <i class="ph ph-book-open"></i>
+            <span data-i18n="start_learning">Start Learning</span>
+          </a>
+          <a href="report.html" class="btn danger">
+            <i class="ph ph-phone-call"></i>
+            <span data-i18n="report_fraud">Report Fraud (1930)</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p data-i18n="footer_text">Created for Digital Safety & Awareness. Stay Vigilant.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CyberSave - Learn</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="logo-container">
+      <i class="ph ph-shield-check" style="color: var(--primary); font-size: 2rem;"></i>
+      <div class="logo">Cyber<span>Save</span></div>
+    </a>
+    <div class="nav-links">
+      <a href="index.html" data-i18n="nav_home">Home</a>
+      <a href="learn.html" data-i18n="nav_learn" style="color: var(--primary);">Learn</a>
+      <a href="quiz.html" data-i18n="nav_quiz">Quiz</a>
+      <a href="report.html" data-i18n="nav_report">Report</a>
+    </div>
+    <div class="nav-controls">
+      <select id="lang-toggle">
+        <option value="en">English</option>
+        <option value="hi">हिंदी (Hindi)</option>
+      </select>
+      <button id="theme-toggle-btn" class="theme-toggle" aria-label="Toggle Light/Dark Theme">
+        <i class="ph ph-sun"></i>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+    <div class="hero" style="min-height: auto; padding: 3rem 1rem;">
+      <h1 data-i18n="learn_title">Be Aware. Be Secure.</h1>
+      <p data-i18n="learn_desc">Understand common threats and how to prevent them.</p>
+    </div>
+
+    <div class="grid">
+      <!-- Item 1 -->
+      <div class="glass-card topic-card">
+        <i class="ph-duotone ph-currency-inr card-icon"></i>
+        <h2 data-i18n="topic_upi">UPI & Bank Frauds</h2>
+        <p data-i18n="topic_upi_desc">Never share your PIN. Receiving money does NOT require a PIN.</p>
+        <ul>
+          <li data-i18n="topic_upi_b1">Only enter PIN when sending money.</li>
+          <li data-i18n="topic_upi_b2">Ignore QR codes sent by strangers.</li>
+        </ul>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="glass-card topic-card">
+        <i class="ph-duotone ph-phone-disconnect card-icon" style="color: var(--secondary);"></i>
+        <h2 data-i18n="topic_calls">Fake Calls & SMS</h2>
+        <p data-i18n="topic_calls_desc">Scammers pretend to be from electricity board or bank.</p>
+        <ul>
+          <li data-i18n="topic_calls_b1">Disconnect threatening calls.</li>
+          <li data-i18n="topic_calls_b2">Check official apps before paying overdue bills.</li>
+        </ul>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="glass-card topic-card">
+        <i class="ph-duotone ph-password card-icon" style="color: #f1c21b;"></i>
+        <h2 data-i18n="topic_passwords">Strong Passwords</h2>
+        <p data-i18n="topic_passwords_desc">Use a mix of letters, numbers, and symbols.</p>
+        <ul>
+          <li data-i18n="topic_passwords_b1">Do not use your name or phone number.</li>
+          <li data-i18n="topic_passwords_b2">Use a different password for every account.</li>
+        </ul>
+      </div>
+      
+      <!-- Item 4 (NEW) -->
+      <div class="glass-card topic-card">
+        <i class="ph-duotone ph-briefcase card-icon" style="color: #08bdba;"></i>
+        <h2 data-i18n="topic_jobs">Fake Job Offers</h2>
+        <p data-i18n="topic_jobs_desc">Scammers promise high-paying jobs but ask for a 'processing fee'.</p>
+        <ul>
+          <li data-i18n="topic_jobs_b1">Legitimate companies NEVER ask for money to hire you.</li>
+          <li data-i18n="topic_jobs_b2">Do not click links offering 'Work from Home Data Entry' via SMS.</li>
+        </ul>
+      </div>
+      
+      <!-- Item 5 (NEW) -->
+      <div class="glass-card topic-card">
+        <i class="ph-duotone ph-users-three card-icon" style="color: #8a3ffc;"></i>
+        <h2 data-i18n="topic_social">Social Media Identity Theft</h2>
+        <p data-i18n="topic_social_desc">Hackers clone accounts and ask friends for emergency money.</p>
+        <ul>
+          <li data-i18n="topic_social_b1">Lock your profile to strangers.</li>
+          <li data-i18n="topic_social_b2">Call your friend physically to verify before sending money.</li>
+        </ul>
+      </div>
+
+      <!-- Item 6 (NEW) -->
+      <div class="glass-card topic-card">
+        <i class="ph-duotone ph-bug-beetle card-icon" style="color: #fa4d56;"></i>
+        <h2 data-i18n="topic_malware">Malicious Links & Apps</h2>
+        <p data-i18n="topic_malware_desc">Links promising free gifts or KYC updates actually install malware.</p>
+        <ul>
+          <li data-i18n="topic_malware_b1">Never install APKs sent over WhatsApp.</li>
+          <li data-i18n="topic_malware_b2">Banks will never send a link to update KYC.</li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p data-i18n="footer_text">Created for Digital Safety & Awareness. Stay Vigilant.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
